@@ -1,0 +1,27 @@
+# Core data processing
+pandas==2.1.4
+numpy==1.24.4
+pyyaml==6.0.1
+
+# HTTP ingestion with retry/backoff
+requests==2.31.0
+retry==0.9.2
+
+# Database access
+# NOTE: apache-airflow 2.8.0 requires SQLAlchemy<2.0 (its official constraint
+# file pins 1.4.50), so SQLAlchemy 2.0.x cannot be installed alongside it.
+sqlalchemy==1.4.50
+
+# Visualisation & notebooks
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+jupyter==1.0.0
+nbformat==5.9.2
+
+# Orchestration
+apache-airflow==2.8.0
+
+# Quality tooling
+flake8==7.0.0
+pytest==7.4.4

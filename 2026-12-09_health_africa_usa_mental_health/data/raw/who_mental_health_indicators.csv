@@ -1,0 +1,185 @@
+country_code,country_name,region,indicator_code,indicator_name,year,value,raw_value,low,high,source
+DZA,Algeria,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.04765,0.048,,,WHO Global Health Observatory
+COG,Congo,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.02002,0.020,,,WHO Global Health Observatory
+CIV,Cote d'Ivoire,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.01731,0.017,,,WHO Global Health Observatory
+SEN,Senegal,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.04006,0.040,,,WHO Global Health Observatory
+SOM,Somalia,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2017,0.00719,0.007,,,WHO Global Health Observatory
+KEN,Kenya,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.06774,0.068,,,WHO Global Health Observatory
+EGY,Egypt,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.03092,0.031,,,WHO Global Health Observatory
+ZMB,Zambia,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.20496,0.205,,,WHO Global Health Observatory
+ZWE,Zimbabwe,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.05704,0.057,,,WHO Global Health Observatory
+ZAF,South Africa,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.11032,0.110,,,WHO Global Health Observatory
+MAR,Morocco,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.37065,0.371,,,WHO Global Health Observatory
+RWA,Rwanda,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.40414,0.404,,,WHO Global Health Observatory
+NER,Niger,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,1.6855,1.685,,,WHO Global Health Observatory
+UGA,Uganda,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.94159,0.942,,,WHO Global Health Observatory
+ETH,Ethiopia,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2017,0.06208,0.062,,,WHO Global Health Observatory
+MOZ,Mozambique,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.76756,0.768,,,WHO Global Health Observatory
+GHA,Ghana,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2016,2.37829,2.378,,,WHO Global Health Observatory
+TZA,Tanzania,Africa,MH_10,mental_health_outpatient_facilities_per_100k,2015,0.06682,0.067,,,WHO Global Health Observatory
+USA,United States,Americas,MH_10,mental_health_outpatient_facilities_per_100k,2016,0.3729,0.373,,,WHO Global Health Observatory
+ZWE,Zimbabwe,Africa,MH_6,psychiatrists_per_100k,2016,0.09507,0.095,,,WHO Global Health Observatory
+GHA,Ghana,Africa,MH_6,psychiatrists_per_100k,2016,0.05801,0.058,,,WHO Global Health Observatory
+EGY,Egypt,Africa,MH_6,psychiatrists_per_100k,2016,1.59952,1.600,,,WHO Global Health Observatory
+USA,United States,Americas,MH_6,psychiatrists_per_100k,2016,10.54202,10.542,,,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_6,psychiatrists_per_100k,2016,0.03865,0.039,,,WHO Global Health Observatory
+ETH,Ethiopia,Africa,MH_6,psychiatrists_per_100k,2017,0.0761,0.076,,,WHO Global Health Observatory
+SEN,Senegal,Africa,MH_6,psychiatrists_per_100k,2016,0.20031,0.200,,,WHO Global Health Observatory
+MOZ,Mozambique,Africa,MH_6,psychiatrists_per_100k,2016,0.04641,0.046,,,WHO Global Health Observatory
+MDG,Madagascar,Africa,MH_6,psychiatrists_per_100k,2016,0.05777,0.058,,,WHO Global Health Observatory
+NER,Niger,Africa,MH_6,psychiatrists_per_100k,2016,0.01397,0.014,,,WHO Global Health Observatory
+MLI,Mali,Africa,MH_6,psychiatrists_per_100k,2016,0.02862,0.029,,,WHO Global Health Observatory
+UGA,Uganda,Africa,MH_6,psychiatrists_per_100k,2016,0.0822,0.082,,,WHO Global Health Observatory
+RWA,Rwanda,Africa,MH_6,psychiatrists_per_100k,2016,0.06019,0.060,,,WHO Global Health Observatory
+ZMB,Zambia,Africa,MH_6,psychiatrists_per_100k,2016,0.0559,0.056,,,WHO Global Health Observatory
+ZAF,South Africa,Africa,MH_6,psychiatrists_per_100k,2016,1.52104,1.521,,,WHO Global Health Observatory
+TZA,Tanzania,Africa,MH_6,psychiatrists_per_100k,2015,0.05568,0.056,,,WHO Global Health Observatory
+KEN,Kenya,Africa,MH_6,psychiatrists_per_100k,2016,0.18418,0.184,,,WHO Global Health Observatory
+SDN,Sudan,Africa,MH_6,psychiatrists_per_100k,2015,0.08021,0.080,,,WHO Global Health Observatory
+AGO,Angola,Africa,MH_6,psychiatrists_per_100k,2016,0.05743,0.057,,,WHO Global Health Observatory
+CIV,Cote d'Ivoire,Africa,MH_6,psychiatrists_per_100k,2016,0.12982,0.130,,,WHO Global Health Observatory
+COG,Congo,Africa,MH_6,psychiatrists_per_100k,2016,0.08007,0.080,,,WHO Global Health Observatory
+MAR,Morocco,Africa,MH_6,psychiatrists_per_100k,2016,0.839,0.839,,,WHO Global Health Observatory
+UGA,Uganda,Africa,MH_16,beds_mental_hospitals_per_100k,2016,1.24549,1.245,,,WHO Global Health Observatory
+GHA,Ghana,Africa,MH_16,beds_mental_hospitals_per_100k,2016,2.90036,2.900,,,WHO Global Health Observatory
+SDN,Sudan,Africa,MH_16,beds_mental_hospitals_per_100k,2015,0.81247,0.812,,,WHO Global Health Observatory
+SOM,Somalia,Africa,MH_16,beds_mental_hospitals_per_100k,2017,0.5033,0.503,,,WHO Global Health Observatory
+RWA,Rwanda,Africa,MH_16,beds_mental_hospitals_per_100k,2016,3.43951,3.440,,,WHO Global Health Observatory
+ZMB,Zambia,Africa,MH_16,beds_mental_hospitals_per_100k,2016,1.3043,1.304,,,WHO Global Health Observatory
+USA,United States,Americas,MH_16,beds_mental_hospitals_per_100k,2016,18.65976,18.660,,,WHO Global Health Observatory
+DZA,Algeria,Africa,MH_16,beds_mental_hospitals_per_100k,2016,10.45608,10.456,,,WHO Global Health Observatory
+AGO,Angola,Africa,MH_16,beds_mental_hospitals_per_100k,2016,0.58508,0.585,,,WHO Global Health Observatory
+TZA,Tanzania,Africa,MH_16,beds_mental_hospitals_per_100k,2015,1.57758,1.578,,,WHO Global Health Observatory
+ZAF,South Africa,Africa,MH_16,beds_mental_hospitals_per_100k,2016,16.55597,16.556,,,WHO Global Health Observatory
+KEN,Kenya,Africa,MH_16,beds_mental_hospitals_per_100k,2016,1.48191,1.482,,,WHO Global Health Observatory
+SEN,Senegal,Africa,MH_16,beds_mental_hospitals_per_100k,2016,0.93477,0.935,,,WHO Global Health Observatory
+MAR,Morocco,Africa,MH_16,beds_mental_hospitals_per_100k,2016,4.17489,4.175,,,WHO Global Health Observatory
+ZWE,Zimbabwe,Africa,MH_16,beds_mental_hospitals_per_100k,2016,11.49742,11.497,,,WHO Global Health Observatory
+MDG,Madagascar,Africa,MH_16,beds_mental_hospitals_per_100k,2016,0.85417,0.854,,,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_16,beds_mental_hospitals_per_100k,2016,0.0,0.000,,,WHO Global Health Observatory
+EGY,Egypt,Africa,MH_16,beds_mental_hospitals_per_100k,2016,7.03789,7.038,,,WHO Global Health Observatory
+TUN,Tunisia,Africa,MH_16,beds_mental_hospitals_per_100k,2017,0.26611,0.266,,,WHO Global Health Observatory
+MOZ,Mozambique,Africa,MH_16,beds_mental_hospitals_per_100k,2016,0.43912,0.439,,,WHO Global Health Observatory
+ETH,Ethiopia,Africa,MH_16,beds_mental_hospitals_per_100k,2017,0.97524,0.975,,,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2014,18.1,18.1 [11-28.1],11.0,28.1,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2015,18.1,18.1 [11.1-28.8],11.1,28.8,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2016,18.2,18.2 [11.2-28.9],11.2,28.9,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2017,18.4,18.4 [11.1-29],11.1,29.0,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2018,18.6,18.6 [11-29.4],11.0,29.4,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2019,18.7,18.7 [10.9-29.2],10.9,29.2,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2020,18.3,18.3 [10.8-28.5],10.8,28.5,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2021,18.3,18.3 [10.7-28.3],10.7,28.3,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2022,18.1,18.1 [10-28.4],10.0,28.4,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2023,17.6,17.6 [9.7-28.2],9.7,28.2,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2005,19.2,19.2 [11.3-30],11.3,30.0,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2006,19.0,19 [11-30],11.0,30.0,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2007,18.6,18.6 [10.7-29.5],10.7,29.5,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2008,18.2,18.2 [10.5-28.6],10.5,28.6,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2009,18.1,18.1 [10.5-28.1],10.5,28.1,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2010,17.9,17.9 [10.4-27.5],10.4,27.5,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2011,18.0,18 [10.5-27.7],10.5,27.7,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2012,18.3,18.3 [11-28.3],11.0,28.3,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2013,18.5,18.5 [11.3-28.4],11.3,28.4,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2000,20.9,20.9 [12.7-32.9],12.7,32.9,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2001,20.6,20.6 [12.3-32.2],12.3,32.2,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2002,19.9,19.9 [11.7-30.9],11.7,30.9,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2003,19.6,19.6 [11.4-30.5],11.4,30.5,WHO Global Health Observatory
+AGO,Angola,Africa,MH_12,suicide_rate_age_standardized_per_100k,2004,19.8,19.8 [11.5-30.5],11.5,30.5,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2000,20.4,20.4 [12.8-31.4],12.8,31.4,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2001,20.2,20.2 [12.6-31.2],12.6,31.2,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2002,20.5,20.5 [12.7-31.5],12.7,31.5,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2003,20.4,20.4 [12.5-30.8],12.5,30.8,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2004,20.5,20.5 [12.5-31.3],12.5,31.3,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2005,20.5,20.5 [12.6-31.4],12.6,31.4,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2006,20.7,20.7 [12.5-32.4],12.5,32.4,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2007,20.4,20.4 [12.1-31.8],12.1,31.8,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2008,20.9,20.9 [12.2-32.3],12.2,32.3,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2009,21.2,21.2 [12.2-32.5],12.2,32.5,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2010,21.5,21.5 [12.3-32.5],12.3,32.5,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2011,21.7,21.7 [12.6-32.4],12.6,32.4,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2012,21.9,21.9 [13-33.3],13.0,33.3,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2013,22.2,22.2 [13.5-33.8],13.5,33.8,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2014,22.0,22 [13.4-34],13.4,34.0,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2015,21.7,21.7 [13.2-34.1],13.2,34.1,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2016,21.6,21.6 [13.1-34.2],13.1,34.2,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2017,21.5,21.5 [13-34.2],13.0,34.2,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2018,21.4,21.4 [12.7-33.7],12.7,33.7,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2019,21.5,21.5 [12.6-33.7],12.6,33.7,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2020,20.9,20.9 [12.2-32.7],12.2,32.7,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2021,21.2,21.2 [12-32.9],12.0,32.9,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2022,20.0,20 [11.2-31.4],11.2,31.4,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,MH_12,suicide_rate_age_standardized_per_100k,2023,19.7,19.7 [10.7-31.6],10.7,31.6,WHO Global Health Observatory
+COD,DR Congo,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2021,18.583402634,18.6,,,WHO Global Health Observatory
+COG,Congo,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2000,11.4,11.4 [6.8-17.9],6.8,17.9,WHO Global Health Observatory
+EGY,Egypt,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2013,0.5,0.5 [0.3-0.7],0.3,0.7,WHO Global Health Observatory
+AGO,Angola,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2021,47.916954041,47.9,,,WHO Global Health Observatory
+NER,Niger,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2006,4.3,4.3 [2.3-7.2],2.3,7.2,WHO Global Health Observatory
+AGO,Angola,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2006,12.9,12.9 [7.3-20.9],7.3,20.9,WHO Global Health Observatory
+ZMB,Zambia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2021,25.196435928,25.2,,,WHO Global Health Observatory
+NER,Niger,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2017,4.9,4.9 [2.6-8.3],2.6,8.3,WHO Global Health Observatory
+MOZ,Mozambique,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2021,36.467281342,36.5,,,WHO Global Health Observatory
+NER,Niger,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2010,4.6,4.6 [2.4-7.3],2.4,7.3,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2017,2.8,2.8 [1.6-4.6],1.6,4.6,WHO Global Health Observatory
+CMR,Cameroon,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2003,11.6,11.6 [6.3-18.1],6.3,18.1,WHO Global Health Observatory
+RWA,Rwanda,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2008,4.9,4.9 [2.6-7.9],2.6,7.9,WHO Global Health Observatory
+SEN,Senegal,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2004,2.2,2.2 [1.4-3.4],1.4,3.4,WHO Global Health Observatory
+ZMB,Zambia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2006,3.5,3.5 [2-5.4],2.0,5.4,WHO Global Health Observatory
+ZMB,Zambia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2021,31.021612167,31.0,,,WHO Global Health Observatory
+AGO,Angola,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,7.7,7.7 [4.2-12.4],4.2,12.4,WHO Global Health Observatory
+AGO,Angola,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,7.6,7.6 [4.1-12.5],4.1,12.5,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,7.1,7.1 [4-11.1],4.0,11.1,WHO Global Health Observatory
+BFA,Burkina Faso,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,7.0,7 [3.8-11.2],3.8,11.2,WHO Global Health Observatory
+COD,DR Congo,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,7.6,7.6 [3.7-14.2],3.7,14.2,WHO Global Health Observatory
+COD,DR Congo,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,7.7,7.7 [3.8-14],3.8,14.0,WHO Global Health Observatory
+CIV,Cote d'Ivoire,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,6.9,6.9 [3.8-11],3.8,11.0,WHO Global Health Observatory
+CIV,Cote d'Ivoire,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,6.9,6.9 [3.8-11.2],3.8,11.2,WHO Global Health Observatory
+COG,Congo,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,8.6,8.6 [4.7-14.3],4.7,14.3,WHO Global Health Observatory
+COG,Congo,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,8.5,8.5 [4.4-14.3],4.4,14.3,WHO Global Health Observatory
+DZA,Algeria,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,2.8,2.8 [1.5-4.4],1.5,4.4,WHO Global Health Observatory
+DZA,Algeria,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,2.7,2.7 [1.4-4.3],1.4,4.3,WHO Global Health Observatory
+ETH,Ethiopia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,5.8,5.8 [3.3-9],3.3,9.0,WHO Global Health Observatory
+ETH,Ethiopia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,5.7,5.7 [3.2-9],3.2,9.0,WHO Global Health Observatory
+GHA,Ghana,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,8.0,8 [4.5-12.7],4.5,12.7,WHO Global Health Observatory
+GHA,Ghana,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,7.9,7.9 [4.4-12.8],4.4,12.8,WHO Global Health Observatory
+EGY,Egypt,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,0.7,0.7 [0.4-1.1],0.4,1.1,WHO Global Health Observatory
+EGY,Egypt,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,0.7,0.7 [0.4-1.1],0.4,1.1,WHO Global Health Observatory
+CMR,Cameroon,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,7.4,7.4 [3.8-11.9],3.8,11.9,WHO Global Health Observatory
+CMR,Cameroon,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,7.4,7.4 [3.8-12.2],3.8,12.2,WHO Global Health Observatory
+KEN,Kenya,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,8.0,8 [4.5-12.8],4.5,12.8,WHO Global Health Observatory
+KEN,Kenya,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,7.9,7.9 [4.4-12.7],4.4,12.7,WHO Global Health Observatory
+MDG,Madagascar,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,8.3,8.3 [4.5-13],4.5,13.0,WHO Global Health Observatory
+MDG,Madagascar,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,8.3,8.3 [4.5-13.2],4.5,13.2,WHO Global Health Observatory
+MAR,Morocco,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,3.2,3.2 [1.6-5.4],1.6,5.4,WHO Global Health Observatory
+MAR,Morocco,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,3.2,3.2 [1.6-5.3],1.6,5.3,WHO Global Health Observatory
+MLI,Mali,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,4.2,4.2 [2.1-6.9],2.1,6.9,WHO Global Health Observatory
+MLI,Mali,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,4.2,4.2 [2.2-6.9],2.2,6.9,WHO Global Health Observatory
+MWI,Malawi,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,9.2,9.2 [5.1-15.5],5.1,15.5,WHO Global Health Observatory
+MWI,Malawi,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,9.2,9.2 [5.2-15.3],5.2,15.3,WHO Global Health Observatory
+NER,Niger,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,5.0,5 [2.5-8.1],2.5,8.1,WHO Global Health Observatory
+NER,Niger,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,4.9,4.9 [2.4-8.1],2.4,8.1,WHO Global Health Observatory
+NGA,Nigeria,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,2.7,2.7 [1.4-4.6],1.4,4.6,WHO Global Health Observatory
+NGA,Nigeria,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,2.7,2.7 [1.4-4.6],1.4,4.6,WHO Global Health Observatory
+MOZ,Mozambique,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,6.0,6 [3.3-9.7],3.3,9.7,WHO Global Health Observatory
+MOZ,Mozambique,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,6.1,6.1 [3.2-10.1],3.2,10.1,WHO Global Health Observatory
+RWA,Rwanda,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,6.8,6.8 [3.7-11],3.7,11.0,WHO Global Health Observatory
+RWA,Rwanda,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,6.7,6.7 [3.6-10.9],3.6,10.9,WHO Global Health Observatory
+SEN,Senegal,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,6.9,6.9 [3.9-10.9],3.9,10.9,WHO Global Health Observatory
+SEN,Senegal,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,6.9,6.9 [3.8-11.2],3.8,11.2,WHO Global Health Observatory
+SDN,Sudan,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,3.0,3 [1.4-5.4],1.4,5.4,WHO Global Health Observatory
+SDN,Sudan,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,3.0,3 [1.4-5.6],1.4,5.6,WHO Global Health Observatory
+SOM,Somalia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,11.3,11.3 [5.9-18.9],5.9,18.9,WHO Global Health Observatory
+SOM,Somalia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,11.1,11.1 [5.7-18.8],5.7,18.8,WHO Global Health Observatory
+ZAF,South Africa,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,15.0,15 [10.2-21.7],10.2,21.7,WHO Global Health Observatory
+ZAF,South Africa,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,15.3,15.3 [10.3-22.1],10.3,22.1,WHO Global Health Observatory
+USA,United States,Americas,SDGSUICIDE,crude_suicide_rate_per_100k,2023,14.0,14 [12.2-16],12.2,16.0,WHO Global Health Observatory
+USA,United States,Americas,SDGSUICIDE,crude_suicide_rate_per_100k,2022,13.5,13.5 [11.8-15.2],11.8,15.2,WHO Global Health Observatory
+ZWE,Zimbabwe,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,6.7,6.7 [3.4-14.1],3.4,14.1,WHO Global Health Observatory
+ZWE,Zimbabwe,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,6.8,6.8 [3.4-14.7],3.4,14.7,WHO Global Health Observatory
+TZA,Tanzania,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,5.9,5.9 [3.2-9.7],3.2,9.7,WHO Global Health Observatory
+TUN,Tunisia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,2.5,2.5 [1.5-3.7],1.5,3.7,WHO Global Health Observatory
+TUN,Tunisia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,2.4,2.4 [1.4-3.6],1.4,3.6,WHO Global Health Observatory
+TZA,Tanzania,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,5.8,5.8 [3-9.5],3.0,9.5,WHO Global Health Observatory
+ZMB,Zambia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,8.9,8.9 [4.8-14.5],4.8,14.5,WHO Global Health Observatory
+ZMB,Zambia,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,8.9,8.9 [4.9-14.1],4.9,14.1,WHO Global Health Observatory
+UGA,Uganda,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2023,5.9,5.9 [3.1-9.8],3.1,9.8,WHO Global Health Observatory
+UGA,Uganda,Africa,SDGSUICIDE,crude_suicide_rate_per_100k,2022,6.0,6 [3.1-9.7],3.1,9.7,WHO Global Health Observatory

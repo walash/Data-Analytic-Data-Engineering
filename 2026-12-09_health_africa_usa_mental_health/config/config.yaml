@@ -1,0 +1,83 @@
+# ---------------------------------------------------------------------------
+# Mental Health in Africa & USA - pipeline configuration
+# All data sources are public APIs; no credentials are required.
+# Paths are relative to the project root.
+# ---------------------------------------------------------------------------
+
+project:
+  name: africa_usa_mental_health
+  description: WHO mental-health system indicators and government health spending, Africa vs USA
+
+data_sources:
+  who_gho:
+    base_url: https://ghoapi.azureedge.net/api/
+    source_label: WHO Global Health Observatory
+    # Keep only "both sexes" / "all ages" observations so every country-year
+    # has exactly one comparable headline value.
+    keep_sex_dims: [SEX_BTSX]
+    keep_age_dims: [AGEGROUP_YEARSALL]
+    indicators:
+      MH_10: mental_health_outpatient_facilities_per_100k
+      MH_6: psychiatrists_per_100k
+      MH_16: beds_mental_hospitals_per_100k
+      MH_12: suicide_rate_age_standardized_per_100k
+      SDGSUICIDE: crude_suicide_rate_per_100k
+  worldbank:
+    base_url: https://api.worldbank.org/v2/
+    source_label: World Bank Open Data
+    format: json
+    per_page: 1000
+    date_range: "2014:2023"
+    indicators:
+      SH.XPD.GHED.GD.ZS: domestic_general_govt_health_expenditure_pct_gdp
+
+countries:
+  # ISO3 code: [display name, region, sub-region]
+  NGA: [Nigeria, Africa, West Africa]
+  ZAF: [South Africa, Africa, Southern Africa]
+  ETH: [Ethiopia, Africa, East Africa]
+  KEN: [Kenya, Africa, East Africa]
+  GHA: [Ghana, Africa, West Africa]
+  TZA: [Tanzania, Africa, East Africa]
+  UGA: [Uganda, Africa, East Africa]
+  EGY: [Egypt, Africa, North Africa]
+  DZA: [Algeria, Africa, North Africa]
+  MAR: [Morocco, Africa, North Africa]
+  MOZ: [Mozambique, Africa, Southern Africa]
+  CMR: [Cameroon, Africa, Central Africa]
+  CIV: [Cote d'Ivoire, Africa, West Africa]
+  MDG: [Madagascar, Africa, East Africa]
+  AGO: [Angola, Africa, Central Africa]
+  SEN: [Senegal, Africa, West Africa]
+  ZMB: [Zambia, Africa, Southern Africa]
+  ZWE: [Zimbabwe, Africa, Southern Africa]
+  RWA: [Rwanda, Africa, East Africa]
+  TUN: [Tunisia, Africa, North Africa]
+  SOM: [Somalia, Africa, East Africa]
+  SDN: [Sudan, Africa, North Africa]
+  COD: [DR Congo, Africa, Central Africa]
+  COG: [Congo, Africa, Central Africa]
+  BFA: [Burkina Faso, Africa, West Africa]
+  MLI: [Mali, Africa, West Africa]
+  MWI: [Malawi, Africa, Southern Africa]
+  NER: [Niger, Africa, West Africa]
+  USA: [United States, Americas, North America]
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  database: data/mental_health.db
+  report: data/pipeline_report.md
+  who_raw_file: who_mental_health_indicators.csv
+  worldbank_raw_file: worldbank_health_expenditure.csv
+
+pipeline:
+  log_level: INFO
+  request_timeout_seconds: 30
+  max_retries: 4
+  backoff_seconds: 2
+  # Observations below this year are excluded from processed outputs.
+  min_year: 2000
+  # Workforce benchmark used to flag shortages (WHO Mental Health Atlas
+  # reports a global median of roughly 1.7 psychiatrists per 100k).
+  psychiatrist_benchmark_per_100k: 1.7

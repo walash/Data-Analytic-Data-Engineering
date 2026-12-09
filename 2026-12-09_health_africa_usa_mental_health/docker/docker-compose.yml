@@ -1,0 +1,32 @@
+# Run from the docker/ directory:
+#   docker compose up --build pipeline
+# Query the warehouse afterwards:
+#   docker compose run --rm pipeline sqlite3 -header -column /app/db/mental_health.db < ../sql/queries.sql
+services:
+  pipeline:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: africa-usa-mental-health:latest
+    container_name: africa_usa_mental_health_pipeline
+    environment:
+      PYTHONUNBUFFERED: "1"
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      CONFIG_PATH: /app/config/config.yaml
+      MH_PROJECT_ROOT: /app
+      # SQLite warehouse lives on the named volume below
+      MH_DB_PATH: /app/db/mental_health.db
+    volumes:
+      - ../data/raw:/app/data/raw
+      - ../data/processed:/app/data/processed
+      - ../config:/app/config:ro
+      - sqlite_data:/app/db
+    command: >
+      sh -c "python src/ingestion/ingest.py &&
+             python src/transformation/transform.py &&
+             python src/loading/load.py"
+    restart: "no"
+
+volumes:
+  sqlite_data:
+    name: africa_usa_mental_health_sqlite

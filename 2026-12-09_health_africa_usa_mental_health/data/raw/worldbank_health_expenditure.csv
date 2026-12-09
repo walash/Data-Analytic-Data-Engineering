@@ -1,0 +1,211 @@
+country_code,country_name,indicator_code,indicator_name,year,value,source
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,1.1340301,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,1.30711842,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,1.51676536,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,1.46055436,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.00303984,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,0.97981894,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.12824702,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.05520773,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.08924341,World Bank Open Data
+AGO,Angola,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.16797769,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,1.40123832,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,1.49067545,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,1.59011114,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,1.33183074,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.96328849,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,0.89862597,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,0.93267012,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,0.85302079,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,0.80445331,World Bank Open Data
+CIV,Cote d'Ivoire,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,0.77760309,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.66923392,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,0.66833162,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,0.48882192,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,0.60675448,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.40687224,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,0.35133773,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,0.14120807,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,0.36593068,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,0.36383638,World Bank Open Data
+CMR,Cameroon,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,0.58977377,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,2.30922818,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,1.71663105,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.87333918,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,3.31185937,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,3.27598047,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,3.84471345,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,3.84453487,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,3.94321752,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,4.33925533,World Bank Open Data
+DZA,Algeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,4.21865416,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,1.57523489,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,1.68629062,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,1.73679698,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,1.32617092,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.29722774,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.35182929,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.65595341,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.56636381,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.58139753,World Bank Open Data
+EGY,"Egypt, Arab Rep.",SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.41039252,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.614245,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,0.72080112,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,0.97926205,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,0.98278511,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.73088509,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,0.76642609,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,0.8612687,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,0.90002954,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,0.96540898,World Bank Open Data
+ETH,Ethiopia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,0.71479559,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,1.86317766,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,2.03708911,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.09936643,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,2.52818918,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.9720608,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.37083328,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.63058531,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.3003906,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.5937829,World Bank Open Data
+GHA,Ghana,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.40883136,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,1.95431077,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,2.00364423,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.22920752,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,2.2100935,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,2.00870633,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.7670722,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.71156442,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,2.03529072,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.92388499,World Bank Open Data
+KEN,Kenya,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.83768213,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,3.42813945,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,2.90570426,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.2556777,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,2.46551728,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,2.02342105,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.9875257,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.98112547,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,2.00518847,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.98215687,World Bank Open Data
+MAR,Morocco,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,2.09785223,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.98797482,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,0.89582229,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,0.74739987,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,0.68988532,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.68268955,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.49675477,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,2.24615121,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,2.37194586,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.99010992,World Bank Open Data
+MDG,Madagascar,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.74814212,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,2.249192,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,2.28882098,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.28472924,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,2.3917768,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.8260498,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.7863487,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.73677838,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.7231313,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.78662503,World Bank Open Data
+MOZ,Mozambique,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.71540534,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.60093319,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,0.61952227,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,0.54102808,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,0.50597858,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.46980387,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,0.49754828,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,0.53266305,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,0.47496933,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,0.58907843,World Bank Open Data
+NGA,Nigeria,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,0.44593188,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,2.41123104,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,2.43239522,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.63611889,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,2.13853812,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.76991165,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.64325416,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.56328964,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.5660044,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,2.10472178,World Bank Open Data
+RWA,Rwanda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,2.19319296,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,1.1920532,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,1.08714914,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,1.20091772,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,1.72161877,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.05768847,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.11893904,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.01061249,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.06801915,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.07820702,World Bank Open Data
+SEN,Senegal,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.080037,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,4.3189435,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,3.9555614,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,4.1127286,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,4.31212521,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,3.56713367,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,3.09321761,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,3.32102466,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,3.40580177,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,3.34255123,World Bank Open Data
+TUN,Tunisia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,3.7496531,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.96664101,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,0.98185784,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,0.94497848,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,0.86159378,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,1.6312809,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.62666011,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.55679071,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.61013722,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.25726104,World Bank Open Data
+TZA,Tanzania,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.19945395,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.92339057,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,0.98358905,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,1.14727044,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,1.19107807,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.57344079,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,0.67459893,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,0.63865817,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,0.78636652,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,0.75713688,World Bank Open Data
+UGA,Uganda,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,0.95077145,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,9.00711727,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,9.11976719,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,9.62210751,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,10.54044342,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,8.59688473,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,8.5214138,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,8.53016281,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,8.55800343,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,8.43071175,World Bank Open Data
+USA,United States,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,8.19843483,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,5.48956871,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,5.38311863,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,5.49496222,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,5.84510279,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,4.80006361,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,4.61023474,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,4.56554031,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,4.57297277,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,4.59632444,World Bank Open Data
+ZAF,South Africa,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,4.3735652,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,2.43413329,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,2.50694346,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,2.82306838,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,3.59365153,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,2.25830793,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,2.08801126,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,2.51039147,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.71430743,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,2.0905416,World Bank Open Data
+ZMB,Zambia,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,1.89382219,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2023,0.94662845,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2022,1.01829815,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2021,0.87981081,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2020,0.6526891,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2019,0.46115172,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2018,1.59526527,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2017,1.550982,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2016,1.37225389,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2015,1.55136275,World Bank Open Data
+ZWE,Zimbabwe,SH.XPD.GHED.GD.ZS,domestic_general_govt_health_expenditure_pct_gdp,2014,2.73156238,World Bank Open Data
