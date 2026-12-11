@@ -1,0 +1,53 @@
+{
+  "data_sources": [
+    {
+      "name": "World Bank Open Data API",
+      "url": "https://api.worldbank.org/v2/",
+      "indicators": [
+        {
+          "code": "NY.GDP.PETR.RT.ZS",
+          "name": "Oil rents (% of GDP)"
+        },
+        {
+          "code": "TX.VAL.FUEL.ZS.UN",
+          "name": "Fuel exports (% of merchandise exports)"
+        },
+        {
+          "code": "EG.ELC.PETR.ZS",
+          "name": "Electricity production from oil sources (%)"
+        },
+        {
+          "code": "NY.GDP.MKTP.CD",
+          "name": "GDP (current US$)"
+        }
+      ],
+      "countries": [
+        "Nigeria",
+        "South Africa",
+        "Angola",
+        "Egypt",
+        "Libya",
+        "Algeria",
+        "United States"
+      ],
+      "date_range": "2015-2023"
+    },
+    {
+      "name": "OPEC Annual Statistical Bulletin",
+      "url": "https://www.opec.org/opec_web/en/publications/202.htm",
+      "description": "Crude oil production and refinery capacity data"
+    },
+    {
+      "name": "IEA World Energy Statistics",
+      "url": "https://www.iea.org/data-and-statistics",
+      "description": "Natural gas production and petrochemical trade data"
+    },
+    {
+      "name": "UN Comtrade Database",
+      "url": "https://comtradeplus.un.org/",
+      "description": "Petrochemical export values (HS codes 27, 29)"
+    }
+  ],
+  "description": "Africa and USA petrochemical sector data: crude oil production, refinery capacity, natural gas production, and petrochemical export values (2015-2023)",
+  "last_updated": "2026-12-11"
+}

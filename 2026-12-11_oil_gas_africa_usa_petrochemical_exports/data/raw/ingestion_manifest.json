@@ -1,0 +1,23 @@
+{
+  "run_at_utc": "2026-12-11T15:06:29.066329+00:00",
+  "dry_run": false,
+  "sources": {
+    "worldbank": {
+      "file": "worldbank_oil_indicators.csv",
+      "rows": 225,
+      "per_indicator": {
+        "NY.GDP.PETR.RT.ZS": 49,
+        "TX.VAL.FUEL.ZS.UN": 52,
+        "EG.ELC.PETR.ZS": 61,
+        "NY.GDP.MKTP.CD": 63
+      },
+      "status": "fetched"
+    },
+    "production_exports": {
+      "file": "petrochemical_production_exports.csv",
+      "rows": 54,
+      "status": "validated",
+      "origin": "Compiled from OPEC ASB, IEA World Energy Statistics, UN Comtrade (HS 27, 29)"
+    }
+  }
+}

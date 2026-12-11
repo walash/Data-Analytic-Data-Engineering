@@ -1,0 +1,92 @@
+# =============================================================================
+# Africa & USA Petrochemical Exports - Pipeline Configuration
+# =============================================================================
+# All paths are relative to the project root. Override the config location with
+# the CONFIG_PATH environment variable.
+
+project:
+  name: africa_usa_petrochemical_exports
+  domain: Oil and Gas
+  sub_theme: Africa and USA Petrochemical Exports
+  start_year: 2015
+  end_year: 2023
+
+# -----------------------------------------------------------------------------
+# API KEYS (PLACEHOLDERS)
+# -----------------------------------------------------------------------------
+# The World Bank API used by this pipeline is public and needs NO key.
+# The keys below are OPTIONAL and only required if you extend ingestion to the
+# paid / registered endpoints. Prefer setting them as environment variables;
+# environment variables always take precedence over values in this file.
+api_keys:
+  # Environment variable: UN_COMTRADE_API_KEY  (https://comtradedeveloper.un.org/)
+  un_comtrade_api_key: "YOUR_UN_COMTRADE_API_KEY_HERE"
+  # Environment variable: EIA_API_KEY  (https://www.eia.gov/opendata/register.php)
+  eia_api_key: "YOUR_EIA_API_KEY_HERE"
+
+# -----------------------------------------------------------------------------
+# FILE PATHS
+# -----------------------------------------------------------------------------
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  database: data/petrochemical_exports.db
+  reports_dir: reports
+  log_dir: logs
+
+raw_files:
+  production_exports: petrochemical_production_exports.csv
+  worldbank_indicators: worldbank_oil_indicators.csv
+  metadata: data_sources_metadata.json
+  ingestion_manifest: ingestion_manifest.json
+
+processed_files:
+  dim_country: dim_country.csv
+  fact_country_year: fact_petrochemical_country_year.csv
+  worldbank_long: worldbank_indicators_clean.csv
+  regional_summary: regional_summary.csv
+
+# -----------------------------------------------------------------------------
+# DATA SOURCES
+# -----------------------------------------------------------------------------
+data_sources:
+  worldbank_api: https://api.worldbank.org/v2/
+  opec_asb: https://www.opec.org/opec_web/en/publications/202.htm
+  iea_statistics: https://www.iea.org/data-and-statistics
+  un_comtrade: https://comtradeplus.un.org/
+
+worldbank:
+  base_url: https://api.worldbank.org/v2
+  format: json
+  per_page: 1000
+  # ISO2 code -> (name, region)
+  countries:
+    NG: {name: Nigeria, region: Africa}
+    AO: {name: Angola, region: Africa}
+    DZ: {name: Algeria, region: Africa}
+    LY: {name: Libya, region: Africa}
+    EG: {name: Egypt, region: Africa}
+    ZA: {name: South Africa, region: Africa}
+    US: {name: United States, region: North America}
+  indicators:
+    NY.GDP.PETR.RT.ZS: oil_rents_pct_gdp
+    TX.VAL.FUEL.ZS.UN: fuel_exports_pct_merchandise
+    EG.ELC.PETR.ZS: electricity_from_oil_pct
+    NY.GDP.MKTP.CD: gdp_current_usd
+
+# -----------------------------------------------------------------------------
+# PIPELINE PARAMETERS
+# -----------------------------------------------------------------------------
+pipeline:
+  log_level: INFO
+  request_timeout_seconds: 30
+  max_retries: 4
+  backoff_min_seconds: 2
+  backoff_max_seconds: 30
+  # Keep existing raw files if the live API is unreachable
+  fallback_to_existing_raw: true
+  # Business-rule validation bounds
+  validation:
+    max_crude_production_kbd: 20000
+    max_pct_value: 100
+  report_top_n: 5

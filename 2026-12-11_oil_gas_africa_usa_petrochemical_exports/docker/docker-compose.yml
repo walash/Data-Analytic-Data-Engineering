@@ -1,0 +1,43 @@
+# Run from the docker/ directory:
+#   docker compose up --build
+# - pipeline : runs ingest -> transform -> load and writes data/petrochemical_exports.db
+# - database : sqlite-web UI to browse/query the SQLite database at http://localhost:8080
+name: africa-usa-petrochemical
+
+services:
+  pipeline:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: africa-usa-petrochemical:latest
+    container_name: petrochem_pipeline
+    environment:
+      PYTHONUNBUFFERED: "1"
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      CONFIG_PATH: /app/config/config.yaml
+      # Optional keys (not needed for the public World Bank API)
+      UN_COMTRADE_API_KEY: ${UN_COMTRADE_API_KEY:-}
+      EIA_API_KEY: ${EIA_API_KEY:-}
+    volumes:
+      - ../data:/app/data
+      - ../config:/app/config:ro
+      - ../reports:/app/reports
+    command: >
+      sh -c "python src/ingestion/ingest.py &&
+             python src/transformation/transform.py &&
+             python src/loading/load.py"
+    restart: "no"
+
+  database:
+    image: coleifer/sqlite-web:latest
+    container_name: petrochem_sqlite_web
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully
+    environment:
+      SQLITE_DATABASE: petrochemical_exports.db
+    volumes:
+      - ../data:/data
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

@@ -1,0 +1,55 @@
+country,region,year,crude_oil_production_kbd,petrochemical_export_value_musd,refinery_capacity_kbd,natural_gas_production_bcm
+Nigeria,Africa,2015,2152,1250,445,49.8
+Nigeria,Africa,2016,1827,980,445,45.2
+Nigeria,Africa,2017,1968,1380,445,47.1
+Nigeria,Africa,2018,1999,1820,445,49.3
+Nigeria,Africa,2019,2003,1650,445,50.1
+Nigeria,Africa,2020,1729,1100,445,46.8
+Nigeria,Africa,2021,1601,1450,445,48.2
+Nigeria,Africa,2022,1450,2100,650,47.5
+Nigeria,Africa,2023,1480,2350,650,48.9
+Angola,Africa,2015,1767,890,65,9.2
+Angola,Africa,2016,1769,720,65,9.8
+Angola,Africa,2017,1640,850,65,10.1
+Angola,Africa,2018,1528,1050,65,10.5
+Angola,Africa,2019,1420,980,65,10.8
+Angola,Africa,2020,1290,720,65,11.2
+Angola,Africa,2021,1175,980,65,11.5
+Angola,Africa,2022,1160,1450,65,11.8
+Angola,Africa,2023,1150,1380,65,12.1
+Algeria,Africa,2015,1574,1450,462,83.3
+Algeria,Africa,2016,1557,1180,462,91.3
+Algeria,Africa,2017,1551,1320,462,92.1
+Algeria,Africa,2018,1540,1680,462,93.5
+Algeria,Africa,2019,1520,1520,462,88.2
+Algeria,Africa,2020,1380,1050,462,82.5
+Algeria,Africa,2021,1390,1380,462,100.8
+Algeria,Africa,2022,1450,2100,462,101.2
+Algeria,Africa,2023,1460,1980,462,99.8
+Libya,Africa,2015,432,380,380,11.5
+Libya,Africa,2016,392,290,380,10.8
+Libya,Africa,2017,810,520,380,12.1
+Libya,Africa,2018,1028,780,380,13.2
+Libya,Africa,2019,1100,820,380,13.8
+Libya,Africa,2020,365,280,380,9.5
+Libya,Africa,2021,1200,950,380,14.2
+Libya,Africa,2022,1150,1380,380,14.8
+Libya,Africa,2023,1180,1250,380,15.1
+Egypt,Africa,2015,720,1850,726,42.5
+Egypt,Africa,2016,680,1520,726,41.2
+Egypt,Africa,2017,660,1680,726,48.8
+Egypt,Africa,2018,640,2100,726,58.5
+Egypt,Africa,2019,620,2250,726,64.9
+Egypt,Africa,2020,600,1850,726,67.8
+Egypt,Africa,2021,590,2380,726,67.5
+Egypt,Africa,2022,580,3200,726,67.1
+Egypt,Africa,2023,570,2980,726,65.8
+United States,North America,2015,9415,52800,18000,767.3
+United States,North America,2016,8832,48500,18100,749.2
+United States,North America,2017,9352,54200,18200,734.5
+United States,North America,2018,10988,68500,18500,831.8
+United States,North America,2019,12861,72100,18800,920.9
+United States,North America,2020,11283,58200,18600,914.6
+United States,North America,2021,11185,72800,18400,934.2
+United States,North America,2022,11888,98500,18200,978.1
+United States,North America,2023,12900,105200,18100,1001.5

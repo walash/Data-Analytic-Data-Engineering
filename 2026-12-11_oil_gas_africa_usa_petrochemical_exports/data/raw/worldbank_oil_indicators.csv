@@ -1,0 +1,226 @@
+country_code,country_name,indicator_code,indicator_name,year,value
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2023,17.1645118145341
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2022,17.8104138851802
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,16.6655816678602
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,15.1443759816359
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,17.407530823059
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,20.0214132762313
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,28.3545953999441
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,41.6758342500917
+AO,Angola,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,45.6669411280362
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2023,106042349567.303
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2022,128233959333.275
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2021,78283923543.8237
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2020,58512033805.8981
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2019,81193813808.0382
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2018,90506061877.2765
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2017,85629598654.1906
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2016,60770049747.3832
+AO,Angola,NY.GDP.MKTP.CD,gdp_current_usd,2015,102543067840.819
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,28.2744398825844
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,18.5719595053837
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,27.504828641196
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,30.7304027285905
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,24.7110060055382
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,19.7483988340046
+AO,Angola,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,12.7187303090272
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2023,94.0897623108281
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2022,94.7828537809567
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2021,94.1298345827204
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2020,93.0772205293186
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2019,95.1707280587394
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2018,95.7673965774684
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,94.4886374753348
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,92.4413912108651
+AO,Angola,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2015,94.0159079753161
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2023,0.279040601975231
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2022,0.237706624018228
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,0.2410822956652
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,0.252483809475717
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,0.403265346146303
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,0.491390883851879
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,0.421946474578054
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,1.36513968052917
+DZ,Algeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,1.3186940862089
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2023,247923887214.655
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2022,225581644702.568
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2021,186231205262.082
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2020,164873415325.201
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2019,193459662090.677
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2018,194554483655.528
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2017,189880896903.073
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2016,180763839522.151
+DZ,Algeria,NY.GDP.MKTP.CD,gdp_current_usd,2015,187493855609.345
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,14.4615654623053
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,9.03841379679424
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,14.1421031504305
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,15.9428081774505
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,12.1565741270026
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,10.0262189142963
+DZ,Algeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,11.7459031918092
+DZ,Algeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,96.1115601990579
+DZ,Algeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,95.3110605757096
+DZ,Algeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2015,95.839787593179
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2023,9.9374132319807
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2022,8.58046394313448
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,6.22959358376457
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,1.08749382105783
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,3.56121600519175
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,4.61057723605735
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,11.2109561732727
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,15.5331605314976
+EG,Egypt,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,20.5388652246078
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2023,395926071447.591
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2022,476747720364.742
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2021,424671765455.704
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2020,383817841547.099
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2019,318678815489.749
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2018,262588632526.73
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2017,248362771739.13
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2016,332441717791.411
+EG,Egypt,NY.GDP.MKTP.CD,gdp_current_usd,2015,329366576819.407
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,2.98581458250197
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,1.85770095140202
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,3.8819618632175
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,5.47658822874947
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,4.12683269397819
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,2.35006516963224
+EG,Egypt,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,3.05526433674059
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2023,18.1531616111814
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2022,35.9532117277136
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2021,31.6971100561669
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2020,20.6229583667758
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2019,26.465801966271
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2018,24.5436332078061
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,19.3528393471568
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,13.7657934284608
+EG,Egypt,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2015,17.8713832773737
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2023,32.945897329459
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2022,26.4610181650483
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,22.3705168341847
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,23.4696951439933
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,25.4517906336088
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,29.1674784980655
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,26.3373903198415
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,22.8613129989277
+LY,Libya,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,42.4362089914945
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2023,44027664915.187
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2022,43246297921.8499
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2021,35217995647.2862
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2020,46854285440.642
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2019,69254496471.6938
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2018,76686029772.1483
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2017,67157452181.7738
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2016,49912073701.298
+LY,Libya,NY.GDP.MKTP.CD,gdp_current_usd,2015,48717501321.3052
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,56.3779371892049
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,9.24399152945122
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,32.7515623093831
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,30.0345298438813
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,20.9466167504799
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,10.7931417666286
+LY,Libya,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,14.4264442000075
+LY,Libya,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2019,94.4050188673453
+LY,Libya,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2018,95.3967472853869
+LY,Libya,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,89.0527915280661
+LY,Libya,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,89.0527915280661
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,0.0411595433531465
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,0.0440745605172762
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,0.047647818086947
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,0.0
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,0.0
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,0.0
+NG,Nigeria,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,0.0
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2023,487387801877.803
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2022,646950257575.455
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2021,609147716965.348
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2020,598586817817.392
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2019,668219992686.575
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2018,421739251509.08
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2017,375745731053.427
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2016,404649125252.16
+NG,Nigeria,NY.GDP.MKTP.CD,gdp_current_usd,2015,493026682800.63
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,6.24674969005013
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,3.31241719212516
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,6.51475056054778
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,7.69068153465603
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,5.47262882301734
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,2.68429043488445
+NG,Nigeria,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,2.78345150643408
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2023,91.6092141524306
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2022,90.7270761068365
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2021,89.147069602161
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2020,88.7002181697857
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2019,87.0392917835315
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2018,94.1137913236198
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,96.031736150959
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,96.4782414446309
+NG,Nigeria,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2015,87.8732996915055
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2023,0.743553284990878
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2022,0.945684535726552
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,0.825775440284035
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,0.878160150026655
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,0.814935242362971
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,0.963474298149812
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,0.756130745693151
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,0.804227079909987
+US,United States,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,0.89959623910076
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2023,27811517000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2022,26054614000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2021,23725645000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2020,21375281000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2019,21539982000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2018,20656516000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2017,19612102000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2016,18804913000000.0
+US,United States,NY.GDP.MKTP.CD,gdp_current_usd,2015,18295019000000.0
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,0.61148265568772
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,0.187625106322478
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,0.368544560120872
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,0.319247607054063
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,0.162525850896316
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,0.0922955001311894
+US,United States,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,0.00752518064782254
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2023,18.6774872527635
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2022,21.4101656084375
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2021,15.9220948098952
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2020,12.7159907896534
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2019,14.1993655796366
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2018,13.5299938279588
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,10.510450824598
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,7.57865354567164
+US,United States,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2015,8.0034184342575
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2023,3.53932902764392
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2022,2.47431265588002
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2021,2.43409199544067
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2020,0.902217342111965
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2019,0.807067680481945
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2018,0.684095367730512
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2017,0.0874050498953491
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2016,0.266669831887223
+ZA,South Africa,EG.ELC.PETR.ZS,electricity_from_oil_pct,2015,1.90182451783461
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2023,381440724491.232
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2022,407596043067.885
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2021,419986284375.368
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2020,337974655408.055
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2019,389330032224.269
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2018,405260723892.517
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2017,381448814653.456
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2016,323585509674.481
+ZA,South Africa,NY.GDP.MKTP.CD,gdp_current_usd,2015,346709790458.563
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2021,0.395954206545834
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2020,0.213036196999097
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2019,0.372819688324446
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2018,0.407106590566775
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2017,0.291332796001722
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2016,0.182131538345159
+ZA,South Africa,NY.GDP.PETR.RT.ZS,oil_rents_pct_gdp,2015,0.194337594746037
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2023,10.7279305896972
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2022,14.3272920099043
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2021,8.68304384294431
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2020,8.10609432073402
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2019,10.050875262098
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2018,10.9922042428029
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2017,12.0071561154403
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2016,9.83410485960525
+ZA,South Africa,TX.VAL.FUEL.ZS.UN,fuel_exports_pct_merchandise,2015,9.75395048126192

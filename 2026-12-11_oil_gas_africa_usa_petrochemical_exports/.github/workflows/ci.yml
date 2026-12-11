@@ -1,0 +1,81 @@
+name: CI - Africa USA Petrochemical Exports
+
+on:
+  push:
+    paths:
+      - "2026-12-11_oil_gas_africa_usa_petrochemical_exports/**"
+      - ".github/workflows/**"
+  pull_request:
+  workflow_dispatch:
+
+defaults:
+  run:
+    # Works both when this project is the repo root and when it lives in a monorepo folder
+    shell: bash
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Locate project directory
+        run: |
+          if [ -f config/config.yaml ]; then echo "PROJECT_DIR=." >> "$GITHUB_ENV";
+          else echo "PROJECT_DIR=2026-12-11_oil_gas_africa_usa_petrochemical_exports" >> "$GITHUB_ENV"; fi
+      - name: Install flake8
+        run: pip install flake8==7.1.1
+      - name: Lint with flake8
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          flake8 src dags --count --select=E9,F63,F7,F82 --show-source --statistics
+          flake8 src dags --count --max-line-length=120 --statistics
+
+  smoke-test:
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Locate project directory
+        run: |
+          if [ -f config/config.yaml ]; then echo "PROJECT_DIR=." >> "$GITHUB_ENV";
+          else echo "PROJECT_DIR=2026-12-11_oil_gas_africa_usa_petrochemical_exports" >> "$GITHUB_ENV"; fi
+      - name: Install pipeline dependencies
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: pip install pandas==2.2.3 numpy==1.26.4 requests==2.32.3 tenacity==9.0.0 PyYAML==6.0.2
+      - name: Compile all modules
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -m py_compile src/ingestion/ingest.py src/transformation/transform.py src/loading/load.py dags/pipeline_dag.py
+      - name: Ingestion dry run
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python src/ingestion/ingest.py --dry-run
+      - name: Transform and load bundled raw data
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          python src/transformation/transform.py
+          python src/loading/load.py
+      - name: Validate database and run analytical queries
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          python - <<'EOF'
+          import re, sqlite3
+          conn = sqlite3.connect("data/petrochemical_exports.db")
+          n = conn.execute("SELECT COUNT(*) FROM fact_petrochemical").fetchone()[0]
+          assert n > 0, "fact_petrochemical is empty"
+          sql = open("sql/queries.sql").read()
+          stmts = [s for s in sql.split(";") if re.search(r"\bSELECT\b", s)]
+          for i, stmt in enumerate(stmts, 1):
+              rows = conn.execute(stmt).fetchall()
+              assert rows, f"Query {i} returned no rows"
+              print(f"Query {i}: {len(rows)} rows")
+          print(f"Smoke test passed: {n} fact rows, {len(stmts)} queries OK")
+          EOF
+      - name: Validate notebook JSON
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -c "import json; nb = json.load(open('notebooks/analysis.ipynb')); assert nb['cells']; print(len(nb['cells']), 'cells')"
