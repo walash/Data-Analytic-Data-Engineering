@@ -1,0 +1,24 @@
+# Run from the docker/ directory:
+#   docker compose up --build
+# Override settings with a .env file next to this compose file, e.g.
+#   LOG_LEVEL=DEBUG
+services:
+  pipeline:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: aviation-analytics:latest
+    container_name: aviation_analytics_pipeline
+    environment:
+      PYTHONUNBUFFERED: "1"
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      CONFIG_PATH: ${CONFIG_PATH:-/app/config/config.yaml}
+      PIPELINE_ENV: ${PIPELINE_ENV:-local}
+    volumes:
+      - ../data:/app/data
+      - ../config:/app/config:ro
+    command: >
+      sh -c "python src/ingestion/ingest.py &&
+             python src/transformation/transform.py &&
+             python src/loading/load.py"
+    restart: "no"

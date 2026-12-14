@@ -1,0 +1,43 @@
+# Africa-USA Airport Passenger Traffic & Aviation Connectivity - pipeline configuration
+# All data sources are public and free. The World Bank API does not require a key.
+
+api:
+  worldbank_base_url: "https://api.worldbank.org/v2"
+  ourairports_base_url: "https://davidmegginson.github.io/ourairports-data"
+  ourairports_airports_file: "airports.csv"
+  worldbank_indicators:
+    passengers: "IS.AIR.PSGR"        # Air transport, passengers carried
+    freight: "IS.AIR.GOOD.MT.K1"     # Air transport, freight (million ton-km)
+  request_timeout_seconds: 60
+  max_retries: 5
+  per_page: 200
+  # No key is required for the public sources above. This slot exists only for
+  # future premium sources (e.g. a commercial flight-schedule API).
+  optional_api_key: "API_KEY_PLACEHOLDER"
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  database_path: "data/aviation_analytics.db"
+  report_path: "data/processed/pipeline_report.txt"
+
+pipeline:
+  countries:
+    - NG   # Nigeria
+    - ZA   # South Africa
+    - ET   # Ethiopia
+    - KE   # Kenya
+    - EG   # Egypt
+    - GH   # Ghana
+    - US   # United States
+  focus_african_countries: [NG, ZA, ET, KE, EG, GH]
+  years:
+    start: 2014
+    end: 2023
+  airport_types:
+    - large_airport
+    - medium_airport
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"

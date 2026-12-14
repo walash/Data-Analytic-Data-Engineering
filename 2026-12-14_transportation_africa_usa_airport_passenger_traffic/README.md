@@ -1,0 +1,198 @@
+# Africa-USA Airport Passenger Traffic & Aviation Connectivity Analytics
+
+| | |
+|---|---|
+| **Domain** | Global Transportation |
+| **Sub-theme** | Airport Passenger Traffic & Aviation Connectivity |
+| **Geographic focus** | Africa (Nigeria, South Africa, Ethiopia, Kenya, Egypt, Ghana) and the USA |
+| **Period** | 2014-2023 |
+| **Pipeline** | Python ETL -> SQLite -> SQL analytics + Jupyter, orchestrated by Airflow, containerised with Docker |
+
+---
+
+## Problem Statement
+
+Africa is home to roughly 18% of the world's population but accounts for a small
+fraction of global air traffic. The six African markets analysed here - Nigeria,
+South Africa, Ethiopia, Kenya, Egypt and Ghana - together carried **58.2 million**
+passengers in 2023, while US carriers flew **941.6 million**. That gap limits
+trade, tourism, diaspora travel and business links between the two regions.
+
+This project builds a reproducible data pipeline to quantify the
+**aviation connectivity gap between Africa and the USA**, answering:
+
+1. How is large/medium airport infrastructure distributed across Africa and the USA?
+2. How did passenger traffic evolve from 2014 to 2023 in each market?
+3. How severe was the COVID-19 shock in 2020, and which markets have recovered?
+4. Is the Africa-USA passenger volume gap narrowing or widening?
+5. How intensively is existing airport infrastructure used (passengers per airport)?
+6. How do air freight and passenger volumes relate in each country?
+
+## Data Sources (all public, no API key required)
+
+| Dataset | URL | Raw file(s) |
+|---|---|---|
+| OurAirports - global airport register | https://davidmegginson.github.io/ourairports-data/airports.csv | `airports_raw.csv`, `airports_filtered.csv` (1,442 large/medium airports in Africa + USA) |
+| OurAirports - country lookup | https://davidmegginson.github.io/ourairports-data/countries.csv | `countries.csv` |
+| World Bank - Air transport, passengers carried (`IS.AIR.PSGR`) | https://api.worldbank.org/v2/country/NG;ZA;ET;KE;EG;GH;US/indicator/IS.AIR.PSGR?format=json | `wb_air_passengers2.json`, `wb_air_passengers.csv` |
+| World Bank - Air transport, freight in million ton-km (`IS.AIR.GOOD.MT.K1`) | https://api.worldbank.org/v2/country/NG;ZA;ET;KE;EG;GH;US/indicator/IS.AIR.GOOD.MT.K1?format=json | `wb_air_freight.json` |
+
+## Architecture
+
+```
+ +--------------------------+      +-------------------------------+
+ |  OurAirports (CSV)       |      |  World Bank API v2 (JSON)     |
+ |  airports.csv            |      |  IS.AIR.PSGR / IS.AIR.GOOD... |
+ +------------+-------------+      +---------------+---------------+
+              |                                    |
+              +-----------------+------------------+
+                                |  HTTP + tenacity retries
+                                v
+              +------------------------------------+
+              |  INGESTION  src/ingestion/ingest.py |
+              |  -> data/raw/*.csv, *.json          |
+              +-----------------+------------------+
+                                |
+                                v
+              +------------------------------------------+
+              |  TRANSFORMATION  src/transformation/      |
+              |  clean nulls, cast types, dedupe,         |
+              |  region tagging (Africa / USA),           |
+              |  YoY growth, 2019 recovery index          |
+              |  -> data/processed/*.csv                  |
+              +-----------------+------------------------+
+                                |
+                                v
+              +------------------------------------------+
+              |  LOADING  src/loading/load.py             |
+              |  SQLite: data/aviation_analytics.db       |
+              |  airports | passenger_traffic |           |
+              |  freight_traffic | country_connectivity   |
+              +--------+-------------------+-------------+
+                       |                   |
+                       v                   v
+        +-----------------------+  +---------------------------+
+        |  sql/queries.sql      |  |  notebooks/analysis.ipynb |
+        |  8 analytical queries |  |  EDA + 9 visualisations   |
+        +-----------------------+  +---------------------------+
+
+  Orchestration: dags/pipeline_dag.py (Airflow, @weekly)
+     ingest_data -> transform_data -> load_data -> generate_report
+  Packaging:     docker/Dockerfile + docker/docker-compose.yml
+  CI:            .github/workflows/ci.yml (flake8 + import smoke test)
+```
+
+## Project Structure
+
+```
+2026-12-14_transportation_africa_usa_airport_passenger_traffic/
+├── .github/workflows/ci.yml       # GitHub Actions: lint + smoke test
+├── config/config.yaml             # API URLs, paths, countries, years, logging
+├── dags/pipeline_dag.py           # Airflow DAG (aviation_analytics_pipeline)
+├── data/
+│   ├── raw/                       # Source data (committed snapshot)
+│   └── processed/                 # Generated by transform.py (git-ignored)
+├── docker/
+│   ├── Dockerfile
+│   └── docker-compose.yml
+├── notebooks/analysis.ipynb       # EDA and visual storytelling
+├── sql/queries.sql                # 8 analytical SQL queries
+├── src/
+│   ├── ingestion/ingest.py
+│   ├── transformation/transform.py
+│   └── loading/load.py
+├── requirements.txt
+└── README.md
+```
+
+## How to Run
+
+### 1. Set up the environment
+
+```bash
+cd 2026-12-14_transportation_africa_usa_airport_passenger_traffic
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 2. Run the pipeline stage by stage
+
+```bash
+python src/ingestion/ingest.py --dry-run   # show planned requests only
+python src/ingestion/ingest.py             # refresh data/raw/ from the sources
+python src/transformation/transform.py     # build data/processed/*.csv
+python src/loading/load.py                 # build data/aviation_analytics.db
+```
+
+The committed `data/raw/` snapshot lets you skip ingestion and start at the
+transformation step offline.
+
+### 3. Explore the results
+
+```bash
+sqlite3 data/aviation_analytics.db < sql/queries.sql
+jupyter notebook notebooks/analysis.ipynb
+```
+
+### 4. Run with Docker
+
+```bash
+cd docker
+docker compose up --build        # runs ingest -> transform -> load
+```
+
+Outputs are written to the host's `data/` folder through a bind mount.
+Set `LOG_LEVEL=DEBUG` in a `docker/.env` file for verbose logs.
+
+### 5. Orchestrate with Airflow
+
+Install Apache Airflow separately (it is intentionally excluded from
+`requirements.txt`), then point Airflow at the DAG:
+
+```bash
+export AVIATION_PROJECT_ROOT=$(pwd)
+cp dags/pipeline_dag.py $AIRFLOW_HOME/dags/
+airflow dags trigger aviation_analytics_pipeline
+```
+
+The `generate_report` task writes `data/processed/pipeline_report.txt`.
+
+## Key Insights
+
+Figures below come from the 2014-2023 World Bank and OurAirports data in this repository.
+
+1. **Infrastructure gap** - the USA has **918** large/medium airports versus **518** across all of Africa.
+   Among the focus countries, South Africa leads with 62, followed by Nigeria (29), Egypt (27),
+   Kenya (18), Ethiopia (16) and Ghana (6).
+2. **Volume gap** - in 2023 US carriers flew **941.6M** passengers vs **58.2M** for the six African
+   markets combined, a **16.2x** gap. The ratio narrowed from 17.8x (2014) to 14.1x (2019),
+   widened to 22.6x in 2021 as African recovery lagged, and was back to 16.2x by 2023.
+3. **COVID-19 shock** - 2019 to 2020 passenger losses ranged from -46.2% (Ghana) and -47.5% (Nigeria)
+   to -68.3% (South Africa) and -70.9% (Kenya). The USA fell 60.1%.
+4. **Divergent recovery** - by 2023 Egypt (126% of 2019), Ethiopia (121%) and the USA (102%) had
+   fully recovered; Nigeria (81%) and Kenya (80%) were near recovery; Ghana (74%) and
+   South Africa (59%) lagged.
+5. **Hub efficiency** - Ethiopia carries about **955k passengers per large/medium airport**, close to the
+   US figure (~1.03M) and nearly 4x South Africa (~249k), showing how a strong hub carrier
+   (Ethiopian Airlines at Addis Ababa) can offset thin infrastructure.
+6. **Freight intensity** - Ethiopia averages ~264 freight ton-km per passenger vs ~53 for the USA;
+   South African air freight fell from 565M ton-km (2019) to under 60M (2023).
+
+## Technologies Used
+
+| Layer | Tools |
+|---|---|
+| Language | Python 3.11 |
+| Ingestion | requests, tenacity (exponential back-off retries) |
+| Transformation | pandas, PyYAML |
+| Storage | SQLite 3 |
+| Analysis | SQL (CTEs, window functions), Jupyter, matplotlib, seaborn, plotly |
+| Orchestration | Apache Airflow (`@weekly` DAG) |
+| Packaging | Docker, Docker Compose |
+| CI/CD | GitHub Actions, flake8 |
+
+## License & Attribution
+
+OurAirports data is released into the public domain. World Bank data is
+licensed under CC BY 4.0 - source: World Bank, World Development Indicators.
