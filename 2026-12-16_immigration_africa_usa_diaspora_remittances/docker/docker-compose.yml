@@ -1,0 +1,41 @@
+# Run from the docker/ directory:
+#   docker compose up --build
+services:
+  pipeline:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: africa-usa-remittances:latest
+    container_name: remittances_pipeline
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONPATH: /app
+      LOG_LEVEL: INFO
+      CONFIG_PATH: /app/config/config.yaml
+      DB_PATH: /app/data/remittances.db
+    volumes:
+      - remittances_data:/app/data
+      - ../config:/app/config:ro
+    depends_on:
+      - db
+    command: >
+      sh -c "python src/ingestion/ingest.py &&
+             python src/transformation/transform.py &&
+             python src/loading/load.py"
+    restart: "no"
+
+  # SQLite is file-based: this service owns the shared volume holding
+  # remittances.db and gives an interactive sqlite3 shell for inspection:
+  #   docker compose exec db sqlite3 /data/remittances.db
+  db:
+    image: keinos/sqlite3:latest
+    container_name: remittances_db
+    environment:
+      DB_FILE: /data/remittances.db
+    volumes:
+      - remittances_data:/data
+    entrypoint: ["sh", "-c", "tail -f /dev/null"]
+    restart: unless-stopped
+
+volumes:
+  remittances_data:
