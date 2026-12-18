@@ -1,0 +1,90 @@
+# ---------------------------------------------------------------------------
+# AI-Powered Supply Chain Optimization: Africa-USA Trade Analytics
+# Central configuration consumed by ingest.py, transform.py, load.py and the DAG.
+# All paths are relative to the project root.
+# ---------------------------------------------------------------------------
+
+api:
+  world_bank_base_url: "https://api.worldbank.org/v2"
+  response_format: "json"
+  per_page: 1000
+  request_timeout_seconds: 30
+  indicators:
+    - id: "NE.EXP.GNFS.ZS"
+      name: "exports_pct_gdp"
+      description: "Exports of goods and services (% of GDP)"
+      output_file: "exports_pct_gdp.csv"
+    - id: "NE.IMP.GNFS.ZS"
+      name: "imports_pct_gdp"
+      description: "Imports of goods and services (% of GDP)"
+      output_file: "imports_pct_gdp.csv"
+    - id: "NY.GDP.MKTP.CD"
+      name: "gdp_usd"
+      description: "GDP (current US$)"
+      output_file: "gdp_usd.csv"
+    - id: "LP.LPI.OVRL.XQ"
+      name: "lpi_score"
+      description: "Logistics performance index: Overall (1=low to 5=high)"
+      output_file: "logistics_performance_index.csv"
+  countries:
+    - iso2: "ZA"
+      iso3: "ZAF"
+      name: "South Africa"
+      region: "Africa"
+    - iso2: "NG"
+      iso3: "NGA"
+      name: "Nigeria"
+      region: "Africa"
+    - iso2: "KE"
+      iso3: "KEN"
+      name: "Kenya"
+      region: "Africa"
+    - iso2: "GH"
+      iso3: "GHA"
+      name: "Ghana"
+      region: "Africa"
+    - iso2: "ET"
+      iso3: "ETH"
+      name: "Ethiopia"
+      region: "Africa"
+    - iso2: "EG"
+      iso3: "EGY"
+      name: "Egypt"
+      region: "Africa"
+    - iso2: "US"
+      iso3: "USA"
+      name: "United States"
+      region: "North America"
+  years:
+    start: 2015
+    end: 2023
+  # The LPI survey is published irregularly (2010, 2012, 2014, 2016, 2018, 2023
+  # edition labelled 2022), so a wider window is pulled for that indicator.
+  lpi_years:
+    start: 2010
+    end: 2023
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  database_path: "data/supply_chain.db"
+  report_path: "data/pipeline_report.txt"
+  trade_summary_file: "trade_summary.csv"
+  enriched_file: "supply_chain_enriched.csv"
+
+pipeline:
+  retry_count: 3
+  retry_delay_seconds: 2
+  log_level: "INFO"
+
+ml:
+  model_type: "LinearRegression"
+  features:
+    - "lpi_score"
+    - "log_gdp_usd"
+  target: "exports_pct_gdp_next_year"
+  test_size: 0.2
+  random_state: 42
+  efficiency_weights:
+    lpi: 0.6
+    trade_openness: 0.4

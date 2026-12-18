@@ -1,0 +1,64 @@
+country_code,country_name,indicator_id,indicator_name,year,imports_pct_gdp
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,21.3443094314355
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,21.8960790564233
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,19.295823265447
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,19.6534798296655
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,24.4799857040743
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,27.9263640649779
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,27.8180475395935
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,19.9010851110947
+EGY,"Egypt, Arab Rep.",NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,21.6620974671631
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,14.0022832171223
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,18.3515393187423
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,16.7133482736483
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,16.8789144434913
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,20.8753289042388
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,22.8266908218905
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,23.4742747776515
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,27.0869584993198
+ETH,Ethiopia,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,30.2928105475922
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,32.3041236367893
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,35.4514122486488
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,32.652711446677
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,35.0500782295317
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,39.3752028696209
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,34.5036220155637
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,36.6714905104435
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,36.6837602962245
+GHA,Ghana,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,42.6895661009546
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,24.2204234378835
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,24.3182954744092
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,21.8923095777051
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,18.9580936008817
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,20.3314661545478
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,21.8727778433835
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,23.2583979340349
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,21.6152747725065
+KEN,Kenya,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,25.1986507884515
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,
+NGA,Nigeria,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,13.878624456192
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,15.2538011117724
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,14.4060572431224
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,13.0168627958622
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,14.4692832148142
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,15.1582483706352
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,14.9478571955214
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,14.5644385592212
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,15.2770653039497
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2023,30.8028984726204
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2022,30.0393246338597
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2021,24.102068763858
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2020,22.3205424712639
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2019,25.7620717945242
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2018,26.2165711981819
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2017,26.1958560481525
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2016,27.7051693349827
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2015,29.0130377322327

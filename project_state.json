@@ -1,6 +1,6 @@
 {
-  "last_domain_index": 1,
-  "last_run_date": "2026-12-16",
+  "last_domain_index": 2,
+  "last_run_date": "2026-12-18",
   "projects_generated": [
     "2026-09-11_transportation_africa_usa_air_cargo",
     "2026-09-14_immigration_africa_usa_refugees",
@@ -33,6 +33,7 @@
     "2026-12-09_health_africa_usa_mental_health",
     "2026-12-11_oil_gas_africa_usa_petrochemical_exports",
     "2026-12-14_transportation_africa_usa_airport_passenger_traffic",
-    "2026-12-16_immigration_africa_usa_diaspora_remittances"
+    "2026-12-16_immigration_africa_usa_diaspora_remittances",
+    "2026-12-18_ai_africa_usa_supply_chain_optimization"
   ]
 }
